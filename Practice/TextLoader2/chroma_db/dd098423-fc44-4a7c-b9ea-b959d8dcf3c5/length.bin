@@ -1,0 +1,26 @@
+AND ARE WORKING IN LOC NEW YORK.
+SELECT DNAME , EMPNO FROM EMP , DEPT
+WHERE EMP.DEPTNO = DEPT.DEPTNO
+AND EMPNO IN (7839,7902) AND LOC = 'NEW YORK' ;
+
+DAY 16
+Thursday, August 6, 2020	9:34 AM
+
+OUTER JOIN 
+"It is used to Obtain Un-Matched Records "
+
+1. Left Outer Join : 
+"It is used to obtain Un-Matched Records of Left Table Along with Matching Records ".
+
+
+Example :
+EMP
+
+
+
+DEPT
+
+	
+Left	Right
+
+Result

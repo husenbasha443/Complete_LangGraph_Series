@@ -1,0 +1,23 @@
+# Python
+venv/
+.env
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector DBs / Embeddings (LangChain / LangGraph)
+chroma_db/
+chroma.sqlite3
+*.bin
+*.faiss
+*.pkl
+hsuen_db/
+faiss_index/
+
+# Logs
+*.log
